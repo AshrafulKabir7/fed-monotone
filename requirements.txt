@@ -1,0 +1,9 @@
+# Versions the pipeline was developed and tested with (CPU is sufficient).
+torch==2.13.0
+numpy==1.26.4
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.17.1        # HiGHS MILP/LP solver used by fedmono/certify.py
+PyYAML==6.0.3
+folktables==0.0.12   # only for the ACS Income dataset
+pytest==9.2.0

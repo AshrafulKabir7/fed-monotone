@@ -1,0 +1,11 @@
+# Known monotone ground truth; covariate skew on a constrained feature (support mismatch)
+exp_name: synthetic_skew
+dataset: synthetic
+dataset_kwargs: {n: 20000, mono_scale: 0.25}   # weak monotone effects (calibrated)
+partition: feature_skew
+skew_feature: x1
+mix: 0.0
+n_clients: 10
+rounds: 100
+local_epochs: 1
+hidden: [64, 64]

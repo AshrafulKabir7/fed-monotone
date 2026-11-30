@@ -1,0 +1,7 @@
+# 4 real hospitals (Cleveland, Hungary, Switzerland, VA)
+exp_name: heart_natural
+dataset: heart
+partition: natural
+rounds: 80
+batch_size: 32
+hidden: [32, 32]

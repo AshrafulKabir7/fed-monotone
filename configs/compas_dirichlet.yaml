@@ -1,0 +1,7 @@
+exp_name: compas_dirichlet
+dataset: compas
+partition: dirichlet
+alpha: 0.3
+n_clients: 5
+rounds: 100
+hidden: [64, 64]

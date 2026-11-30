@@ -1,0 +1,17 @@
+# Main comparison: every dataset x every method; lambda swept and selected on VALIDATION.
+exp_name: main
+common: {certify_final: false}
+datasets:
+  - configs/synthetic_skew.yaml
+  - configs/adult_dirichlet.yaml
+  - configs/compas_dirichlet.yaml
+  - configs/german.yaml
+  - configs/heart_natural.yaml
+  - configs/acs_natural.yaml
+grid:
+  - {method: fedavg}
+  - {method: mono_arch}
+  - {method: fedavg, partition: central}
+  - {method: mono_arch, partition: central}
+  - {method: [pairwise, grad_data, grad_mixup, grad_box, grad_box_server, cegis], lam: [0.1, 1.0, 10.0]}
+seeds: [0, 1, 2, 3, 4]

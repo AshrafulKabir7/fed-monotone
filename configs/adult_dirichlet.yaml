@@ -1,0 +1,8 @@
+exp_name: adult_dirichlet
+dataset: adult
+partition: dirichlet
+alpha: 0.3
+n_clients: 10
+rounds: 40
+eval_every: 2   # val AUC peaks by round ~10 (calibration)
+hidden: [64, 64]

@@ -1,0 +1,11 @@
+# How does heterogeneity affect violations?  Label skew (Adult, alpha) and covariate skew on a
+# constrained feature (synthetic, mix: 0 = each client owns a band of x1, 1 = IID).
+# All penalty methods use the same lambda (10) so the comparison is at matched strength (see FINDINGS F3).
+exp_name: heterogeneity
+common: {eval_every: 10, certify_final: false}
+datasets:
+  - configs/adult_dirichlet.yaml
+grid:
+  - {method: [fedavg, mono_arch], alpha: [0.1, 0.3, 1.0, 100.0]}
+  - {method: [grad_data, grad_box, cegis], alpha: [0.1, 0.3, 1.0, 100.0], lam: 10.0}
+seeds: [0, 1, 2]

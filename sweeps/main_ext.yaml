@@ -1,0 +1,16 @@
+# Fix the lambda-at-boundary issue found in the main sweep (written into the SAME experiment "main",
+# so analysis picks the best lambda over the full grid; finished runs are skipped).
+# grad_mixup / grad_box_server are not extended: they never beat grad_data / grad_box (appendix only).
+exp_name: main
+common: {certify_final: false}
+datasets:
+  - configs/synthetic_skew.yaml
+  - configs/adult_dirichlet.yaml
+  - configs/compas_dirichlet.yaml
+  - configs/german.yaml
+  - configs/heart_natural.yaml
+  - configs/acs_natural.yaml
+grid:
+  - {method: [grad_data, grad_box, cegis], lam: [30.0, 100.0]}
+  - {method: pairwise, lam: 0.01}
+seeds: [0, 1, 2, 3, 4]

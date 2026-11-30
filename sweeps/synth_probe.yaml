@@ -1,0 +1,6 @@
+exp_name: synth_probe
+common: {rounds: 100, eval_every: 5, certify_final: false}
+datasets: [configs/synthetic_skew.yaml]
+grid:
+  - {method: [fedavg, grad_box, mono_arch], dataset_kwargs: [{n: 6000, mono_scale: 0.25}, {n: 6000, mono_scale: 0.5}, {n: 20000, mono_scale: 0.25}]}
+seeds: [0]

@@ -1,0 +1,9 @@
+# n=1000: keep the federation small
+exp_name: german
+dataset: german
+partition: dirichlet
+alpha: 1.0
+n_clients: 3
+min_client_size: 100
+rounds: 100
+hidden: [32, 32]

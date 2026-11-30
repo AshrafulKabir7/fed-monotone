@@ -1,0 +1,8 @@
+exp_name: heterogeneity
+common: {eval_every: 10, certify_final: false}
+datasets:
+  - configs/synthetic_skew.yaml
+grid:
+  - {method: [fedavg, mono_arch], mix: [0.0, 0.25, 0.5, 1.0]}
+  - {method: [grad_data, grad_box, cegis], mix: [0.0, 0.25, 0.5, 1.0], lam: 10.0}
+seeds: [0, 1, 2]

@@ -1,0 +1,8 @@
+# E2: extend the lambda grid for Grad-Data / Grad-Box until the AUC constraint binds (into exp "main").
+exp_name: main
+common: {certify_final: false}
+datasets: [configs/synthetic_skew.yaml, configs/adult_dirichlet.yaml, configs/compas_dirichlet.yaml,
+           configs/german.yaml, configs/heart_natural.yaml, configs/acs_natural.yaml]
+grid:
+  - {method: [grad_data, grad_box], lam: [300.0, 1000.0]}
+seeds: [0, 1, 2, 3, 4]

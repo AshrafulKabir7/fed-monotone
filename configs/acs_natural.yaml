@@ -1,0 +1,9 @@
+# US states as clients (downloads ACS PUMS on first run).
+# 5 large states capped at 8000 rows + 5 small states (natural size heterogeneity).
+exp_name: acs_natural
+dataset: acs_income
+dataset_kwargs: {states: [CA, TX, NY, FL, IL, WY, VT, NM, MS, ME], max_per_state: 8000}
+partition: natural
+rounds: 100
+batch_size: 64
+hidden: [64, 64]

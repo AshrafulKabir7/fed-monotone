@@ -1,0 +1,6 @@
+acs_income: Spearman rho(V_box, legacy MVR) = -0.081 over 135 runs
+adult: Spearman rho(V_box, legacy MVR) = -0.145 over 135 runs
+compas: Spearman rho(V_box, legacy MVR) = -0.003 over 135 runs
+german: Spearman rho(V_box, legacy MVR) = 0.128 over 270 runs
+heart: Spearman rho(V_box, legacy MVR) = 0.423 over 270 runs
+synthetic: Spearman rho(V_box, legacy MVR) = 0.364 over 135 runs

@@ -1,0 +1,11 @@
+# ~1 minute end-to-end check of the whole pipeline
+exp_name: smoke
+dataset: synthetic
+dataset_kwargs: {n: 4000}
+partition: feature_skew
+skew_feature: x1
+n_clients: 5
+rounds: 6
+eval_every: 3
+hidden: [32, 32]
+certify_time_limit: 5

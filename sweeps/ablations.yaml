@@ -1,0 +1,10 @@
+# E1: location vs. number of penalty points (box-only; client data with matched point count).
+# E3: penalties trained on pooled (centralized) data. Matched lambda, same seeds as "main" -> paired comparisons.
+exp_name: ablations
+common: {certify_final: false}
+datasets: [configs/synthetic_skew.yaml, configs/adult_dirichlet.yaml, configs/compas_dirichlet.yaml,
+           configs/german.yaml, configs/heart_natural.yaml, configs/acs_natural.yaml]
+grid:
+  - {method: [grad_boxonly, grad_data2x], lam: [10.0, 100.0]}
+  - {method: [grad_data, grad_box, cegis], partition: central, lam: 100.0}
+seeds: [0, 1, 2, 3, 4]

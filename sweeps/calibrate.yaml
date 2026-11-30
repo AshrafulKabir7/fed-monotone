@@ -1,0 +1,16 @@
+# Is the training budget enough? FedAvg vs centralized vs one penalty method, 100 rounds.
+exp_name: calibrate
+common: {rounds: 100, eval_every: 5, certify_final: false}
+datasets:
+  - configs/synthetic_skew.yaml
+  - configs/adult_dirichlet.yaml
+  - configs/compas_dirichlet.yaml
+  - configs/german.yaml
+  - configs/heart_natural.yaml
+  - configs/acs_natural.yaml
+grid:
+  - {method: fedavg}
+  - {method: fedavg, partition: central}
+  - {method: mono_arch}
+  - {method: grad_box, lam: 1.0}
+seeds: [0]
